@@ -1,0 +1,32 @@
+{
+  "NN_SETUP": {
+    "dim": 30,
+    "min_val": -14,
+    "max_val": 15,
+    "size": 5000,
+    "dist": 16,
+    "dist_margin": 0.1,
+    "n_queries": 100,
+    "count_tc": 100,
+    "memory_tc": 10,
+    "memory_unit": "k"
+  },
+"TO_RUN": {
+    "ANNOY": "True",
+    "HKM_TREE": "True",
+    "HNSWG": "True",
+    "IVFFLAT": "True",
+    "LCCS_LSH": "True",
+    "LSL_LSH": "True",
+    "MP_LSH": "True",
+    "LINEAR_SCAN": "True"
+  },
+
+  "ANNOY_ARGS": [],
+  "HKM_TREE_ARGS": [],
+  "HNSWG_ARGS": [],
+  "IVFFLAT_ARGS": [],
+  "LCCS_LSH_ARGS": [],
+  "LSL_LSH_ARGS": [],
+  "MP_LSH_ARGS": []
+}

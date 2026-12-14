@@ -1,0 +1,3 @@
+class Vector:
+    def __init__(self, id: int | None) -> None:
+        self.id = id

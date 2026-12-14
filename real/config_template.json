@@ -1,0 +1,83 @@
+{
+  "NN_SETUP": {
+    "dim": 30,
+    "min_val": -14,
+    "max_val": 15,
+    "size": 500,
+    "dist": 20,
+    "dist_margin": 1.5,
+    "n_queries": 3,
+    "count_tc": 1,
+    "memory_tc": 1,
+    "memory_unit": "k"
+  },
+
+  "TO_RUN": {
+    "ANNOY": "True",
+    "HKM_TREE": "True",
+    "HNSWG": "True",
+    "IVFFLAT": "True",
+    "LCCS_LSH": "True",
+    "LSL_LSH": "True",
+    "MP_LSH": "True",
+    "LINEAR_SCAN": "True"
+  },
+
+  "ANNOY_ARGS": [
+    {
+      "trees": 5,
+      "leaf_size": 100,
+      "probes": 5
+    }
+  ],
+
+  "HKM_TREE_ARGS": [
+    {
+      "degree": 16,
+      "leaf_size": 24,
+      "probes": 5
+    }
+  ],
+
+  "HNSWG_ARGS": [
+    {
+      "M": 16,
+      "ef": 10,
+      "ef_con": 20
+    }
+  ],
+
+  "IVFFLAT_ARGS": [
+    {
+      "clusters": 34,
+      "probes": 5
+    }
+  ],
+
+  "LCCS_LSH_ARGS": [
+    {
+      "k": 20,
+      "w": 4,
+      "probes": 20
+    }
+  ],
+
+  "LSL_LSH_ARGS": [
+    {
+      "lists": 2,
+      "k": 15,
+      "w": 4,
+      "probes": 8
+    }
+  ],
+
+  "MP_LSH_ARGS": [
+    {
+      "tables": 8,
+      "k": 15,
+      "probes": 30,
+      "w": 4
+    }
+  ]
+
+}

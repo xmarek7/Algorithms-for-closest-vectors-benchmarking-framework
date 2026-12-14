@@ -1,0 +1,42 @@
+{
+  "BCP_SETUP": {
+    "dim": 128,
+    "size": 1000,
+    "dist": 12,
+    "count_tc": 1,
+    "memory_tc": 1,
+    "memory_unit": "k"
+  },
+
+  "TO_RUN": {
+    "RUN_RCP_LSH": "True",
+    "RUN_WINDOWED": "True",
+    "RUN_MIH": "True",
+    "RUN_EXHAUSTIVE": "True"
+  },
+
+  "RCP_LSH_ARGS": [
+    {"k": 12},
+    {"k": 14}
+],
+
+  "MIH_ARGS": [
+    {"z": 10},
+    {"z": 12}
+  ],
+
+  "WINDOWED_ARGS": [
+    {"size": 100,
+      "branches": 1000,
+      "weight_criteria": "EXACT",
+      "epsilon": "None"
+    },
+    {"size": 200,
+      "branches": 1000,
+      "weight_criteria": "DEVIATION",
+      "epsilon": 1
+    }
+  ]
+
+
+}
